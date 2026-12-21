@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cloud_video_player_pip_action_play">Play</string>
+    <string name="cloud_video_player_pip_action_pause">Pause</string>
+    <string name="cloud_video_player_pip_action_rewind">Rewind</string>
+    <string name="cloud_video_player_pip_action_forward">Forward</string>
+</resources>
